@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          run_install: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm format:check
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build
+      - name: Verify demo analysis is deterministic
+        run: |
+          node packages/cli/dist/bin.js analyze examples/demo-nestjs --output /tmp/architecture-a.json
+          node packages/cli/dist/bin.js analyze examples/demo-nestjs --output /tmp/architecture-b.json
+          cmp /tmp/architecture-a.json /tmp/architecture-b.json
+      - name: Verify bundled action is current
+        run: git diff --exit-code -- github-action/dist/index.cjs
+      - name: Verify publishable package contents
+        run: |
+          pnpm --filter @archrift/cli pack --pack-destination /tmp/archrift-pack
+          tar -tf /tmp/archrift-pack/*.tgz | sort
+
+  node-compatibility:
+    name: Node.js ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          run_install: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm test

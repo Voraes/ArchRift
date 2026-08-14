@@ -1,0 +1,21 @@
+name: Architecture Review
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  architecture:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Review architecture
+        uses: ./github-action
+        with:
+          project-path: examples/demo-nestjs

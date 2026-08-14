@@ -1,0 +1,51 @@
+{
+  "name": "@archrift/viewer",
+  "version": "0.1.0",
+  "description": "Local interactive architecture viewer for ArchRift",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/archrift/archrift.git",
+    "directory": "apps/viewer"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/server/index.d.ts",
+      "default": "./dist/server/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "pnpm build:server && pnpm build:client",
+    "build:server": "tsc -b tsconfig.server.json",
+    "build:client": "vite build",
+    "dev": "vite",
+    "typecheck": "pnpm typecheck:server && pnpm typecheck:client",
+    "typecheck:server": "tsc -p tsconfig.server.json --noEmit",
+    "typecheck:client": "tsc -p tsconfig.client.json --noEmit"
+  },
+  "dependencies": {
+    "@archrift/core": "workspace:*",
+    "@dagrejs/dagre": "^1.1.0",
+    "@xyflow/react": "^12.0.0",
+    "lucide-react": "^0.540.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/dagre": "^0.7.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}

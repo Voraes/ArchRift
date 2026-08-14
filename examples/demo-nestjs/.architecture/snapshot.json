@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "@archrift/demo-nestjs",
+    "root": "."
+  },
+  "nodes": [
+    {
+      "id": "controller:src/checkout/checkout.controller.ts#CheckoutController",
+      "type": "controller",
+      "name": "CheckoutController",
+      "module": "CheckoutModule",
+      "source": {
+        "file": "src/checkout/checkout.controller.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "controller:src/customers/customers.controller.ts#CustomersController",
+      "type": "controller",
+      "name": "CustomersController",
+      "module": "CustomersModule",
+      "source": {
+        "file": "src/customers/customers.controller.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "controller:src/inventory/inventory.controller.ts#InventoryController",
+      "type": "controller",
+      "name": "InventoryController",
+      "module": "InventoryModule",
+      "source": {
+        "file": "src/inventory/inventory.controller.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "controller:src/orders/orders.controller.ts#OrdersController",
+      "type": "controller",
+      "name": "OrdersController",
+      "module": "OrdersModule",
+      "source": {
+        "file": "src/orders/orders.controller.ts",
+        "line": 10,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "controller:src/payments/payments.controller.ts#PaymentsController",
+      "type": "controller",
+      "name": "PaymentsController",
+      "module": "PaymentsModule",
+      "source": {
+        "file": "src/payments/payments.controller.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "event:<events>#order.created",
+      "type": "event",
+      "name": "order.created",
+      "source": {
+        "file": "src/notifications/notifications.service.ts",
+        "line": 6,
+        "column": 3
+      },
+      "confidence": "inferred"
+    },
+    {
+      "id": "module:src/app.module.ts#AppModule",
+      "type": "module",
+      "name": "AppModule",
+      "source": {
+        "file": "src/app.module.ts",
+        "line": 10,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "module:src/checkout/checkout.module.ts#CheckoutModule",
+      "type": "module",
+      "name": "CheckoutModule",
+      "source": {
+        "file": "src/checkout/checkout.module.ts",
+        "line": 6,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "module:src/customers/customers.module.ts#CustomersModule",
+      "type": "module",
+      "name": "CustomersModule",
+      "source": {
+        "file": "src/customers/customers.module.ts",
+        "line": 5,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "module:src/inventory/inventory.module.ts#InventoryModule",
+      "type": "module",
+      "name": "InventoryModule",
+      "source": {
+        "file": "src/inventory/inventory.module.ts",
+        "line": 5,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "module:src/notifications/notifications.module.ts#NotificationsModule",
+      "type": "module",
+      "name": "NotificationsModule",
+      "source": {
+        "file": "src/notifications/notifications.module.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "module:src/orders/orders.module.ts#OrdersModule",
+      "type": "module",
+      "name": "OrdersModule",
+      "source": {
+        "file": "src/orders/orders.module.ts",
+        "line": 9,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "module:src/payments/payments.module.ts#PaymentsModule",
+      "type": "module",
+      "name": "PaymentsModule",
+      "source": {
+        "file": "src/payments/payments.module.ts",
+        "line": 6,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "repository:src/orders/orders.repository.ts#OrderRepository",
+      "type": "repository",
+      "name": "OrderRepository",
+      "module": "OrdersModule",
+      "source": {
+        "file": "src/orders/orders.repository.ts",
+        "line": 3,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "service:src/checkout/checkout.service.ts#CheckoutService",
+      "type": "service",
+      "name": "CheckoutService",
+      "module": "CheckoutModule",
+      "source": {
+        "file": "src/checkout/checkout.service.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "service:src/customers/customers.service.ts#CustomersService",
+      "type": "service",
+      "name": "CustomersService",
+      "module": "CustomersModule",
+      "source": {
+        "file": "src/customers/customers.service.ts",
+        "line": 3,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "service:src/inventory/inventory.service.ts#InventoryService",
+      "type": "service",
+      "name": "InventoryService",
+      "module": "InventoryModule",
+      "source": {
+        "file": "src/inventory/inventory.service.ts",
+        "line": 3,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "service:src/notifications/notifications.service.ts#NotificationsService",
+      "type": "service",
+      "name": "NotificationsService",
+      "module": "NotificationsModule",
+      "source": {
+        "file": "src/notifications/notifications.service.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "service:src/orders/orders.service.ts#OrdersService",
+      "type": "service",
+      "name": "OrdersService",
+      "module": "OrdersModule",
+      "source": {
+        "file": "src/orders/orders.service.ts",
+        "line": 8,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "service:src/payments/legacy-billing.service.ts#LegacyBillingService",
+      "type": "service",
+      "name": "LegacyBillingService",
+      "module": "PaymentsModule",
+      "source": {
+        "file": "src/payments/legacy-billing.service.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain"
+    },
+    {
+      "id": "service:src/payments/payments.service.ts#PaymentsService",
+      "type": "service",
+      "name": "PaymentsService",
+      "module": "PaymentsModule",
+      "source": {
+        "file": "src/payments/payments.service.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain"
+    }
+  ],
+  "edges": [
+    {
+      "type": "consumes",
+      "source": "event:<events>#order.created",
+      "target": "service:src/notifications/notifications.service.ts#NotificationsService",
+      "location": {
+        "file": "src/notifications/notifications.service.ts",
+        "line": 6,
+        "column": 3
+      },
+      "confidence": "certain",
+      "id": "consumes:event:<events>#order.created->service:src/notifications/notifications.service.ts#NotificationsService"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/checkout/checkout.module.ts#CheckoutModule",
+      "target": "controller:src/checkout/checkout.controller.ts#CheckoutController",
+      "location": {
+        "file": "src/checkout/checkout.module.ts",
+        "line": 6,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/checkout/checkout.module.ts#CheckoutModule->controller:src/checkout/checkout.controller.ts#CheckoutController"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/checkout/checkout.module.ts#CheckoutModule",
+      "target": "service:src/checkout/checkout.service.ts#CheckoutService",
+      "location": {
+        "file": "src/checkout/checkout.module.ts",
+        "line": 6,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/checkout/checkout.module.ts#CheckoutModule->service:src/checkout/checkout.service.ts#CheckoutService"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/customers/customers.module.ts#CustomersModule",
+      "target": "controller:src/customers/customers.controller.ts#CustomersController",
+      "location": {
+        "file": "src/customers/customers.module.ts",
+        "line": 5,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/customers/customers.module.ts#CustomersModule->controller:src/customers/customers.controller.ts#CustomersController"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/customers/customers.module.ts#CustomersModule",
+      "target": "service:src/customers/customers.service.ts#CustomersService",
+      "location": {
+        "file": "src/customers/customers.module.ts",
+        "line": 5,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/customers/customers.module.ts#CustomersModule->service:src/customers/customers.service.ts#CustomersService"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/inventory/inventory.module.ts#InventoryModule",
+      "target": "controller:src/inventory/inventory.controller.ts#InventoryController",
+      "location": {
+        "file": "src/inventory/inventory.module.ts",
+        "line": 5,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/inventory/inventory.module.ts#InventoryModule->controller:src/inventory/inventory.controller.ts#InventoryController"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/inventory/inventory.module.ts#InventoryModule",
+      "target": "service:src/inventory/inventory.service.ts#InventoryService",
+      "location": {
+        "file": "src/inventory/inventory.module.ts",
+        "line": 5,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/inventory/inventory.module.ts#InventoryModule->service:src/inventory/inventory.service.ts#InventoryService"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/notifications/notifications.module.ts#NotificationsModule",
+      "target": "service:src/notifications/notifications.service.ts#NotificationsService",
+      "location": {
+        "file": "src/notifications/notifications.module.ts",
+        "line": 4,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/notifications/notifications.module.ts#NotificationsModule->service:src/notifications/notifications.service.ts#NotificationsService"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/orders/orders.module.ts#OrdersModule",
+      "target": "controller:src/orders/orders.controller.ts#OrdersController",
+      "location": {
+        "file": "src/orders/orders.module.ts",
+        "line": 9,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/orders/orders.module.ts#OrdersModule->controller:src/orders/orders.controller.ts#OrdersController"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/orders/orders.module.ts#OrdersModule",
+      "target": "repository:src/orders/orders.repository.ts#OrderRepository",
+      "location": {
+        "file": "src/orders/orders.module.ts",
+        "line": 9,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/orders/orders.module.ts#OrdersModule->repository:src/orders/orders.repository.ts#OrderRepository"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/orders/orders.module.ts#OrdersModule",
+      "target": "service:src/orders/orders.service.ts#OrdersService",
+      "location": {
+        "file": "src/orders/orders.module.ts",
+        "line": 9,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/orders/orders.module.ts#OrdersModule->service:src/orders/orders.service.ts#OrdersService"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/payments/payments.module.ts#PaymentsModule",
+      "target": "controller:src/payments/payments.controller.ts#PaymentsController",
+      "location": {
+        "file": "src/payments/payments.module.ts",
+        "line": 6,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/payments/payments.module.ts#PaymentsModule->controller:src/payments/payments.controller.ts#PaymentsController"
+    },
+    {
+      "id": "contains:module:src/payments/payments.module.ts#PaymentsModule->service:src/payments/legacy-billing.service.ts#LegacyBillingService",
+      "type": "contains",
+      "source": "module:src/payments/payments.module.ts#PaymentsModule",
+      "target": "service:src/payments/legacy-billing.service.ts#LegacyBillingService",
+      "confidence": "certain"
+    },
+    {
+      "type": "contains",
+      "source": "module:src/payments/payments.module.ts#PaymentsModule",
+      "target": "service:src/payments/payments.service.ts#PaymentsService",
+      "location": {
+        "file": "src/payments/payments.module.ts",
+        "line": 6,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "contains:module:src/payments/payments.module.ts#PaymentsModule->service:src/payments/payments.service.ts#PaymentsService"
+    },
+    {
+      "type": "exports",
+      "source": "module:src/customers/customers.module.ts#CustomersModule",
+      "target": "service:src/customers/customers.service.ts#CustomersService",
+      "location": {
+        "file": "src/customers/customers.module.ts",
+        "line": 5,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "exports:module:src/customers/customers.module.ts#CustomersModule->service:src/customers/customers.service.ts#CustomersService"
+    },
+    {
+      "type": "exports",
+      "source": "module:src/inventory/inventory.module.ts#InventoryModule",
+      "target": "service:src/inventory/inventory.service.ts#InventoryService",
+      "location": {
+        "file": "src/inventory/inventory.module.ts",
+        "line": 5,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "exports:module:src/inventory/inventory.module.ts#InventoryModule->service:src/inventory/inventory.service.ts#InventoryService"
+    },
+    {
+      "type": "exports",
+      "source": "module:src/orders/orders.module.ts#OrdersModule",
+      "target": "service:src/orders/orders.service.ts#OrdersService",
+      "location": {
+        "file": "src/orders/orders.module.ts",
+        "line": 9,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "exports:module:src/orders/orders.module.ts#OrdersModule->service:src/orders/orders.service.ts#OrdersService"
+    },
+    {
+      "type": "exports",
+      "source": "module:src/payments/payments.module.ts#PaymentsModule",
+      "target": "service:src/payments/payments.service.ts#PaymentsService",
+      "location": {
+        "file": "src/payments/payments.module.ts",
+        "line": 6,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "exports:module:src/payments/payments.module.ts#PaymentsModule->service:src/payments/payments.service.ts#PaymentsService"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/app.module.ts#AppModule",
+      "target": "module:src/checkout/checkout.module.ts#CheckoutModule",
+      "location": {
+        "file": "src/app.module.ts",
+        "line": 10,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/app.module.ts#AppModule->module:src/checkout/checkout.module.ts#CheckoutModule"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/app.module.ts#AppModule",
+      "target": "module:src/customers/customers.module.ts#CustomersModule",
+      "location": {
+        "file": "src/app.module.ts",
+        "line": 10,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/app.module.ts#AppModule->module:src/customers/customers.module.ts#CustomersModule"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/app.module.ts#AppModule",
+      "target": "module:src/inventory/inventory.module.ts#InventoryModule",
+      "location": {
+        "file": "src/app.module.ts",
+        "line": 10,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/app.module.ts#AppModule->module:src/inventory/inventory.module.ts#InventoryModule"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/app.module.ts#AppModule",
+      "target": "module:src/notifications/notifications.module.ts#NotificationsModule",
+      "location": {
+        "file": "src/app.module.ts",
+        "line": 10,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/app.module.ts#AppModule->module:src/notifications/notifications.module.ts#NotificationsModule"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/app.module.ts#AppModule",
+      "target": "module:src/orders/orders.module.ts#OrdersModule",
+      "location": {
+        "file": "src/app.module.ts",
+        "line": 10,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/app.module.ts#AppModule->module:src/orders/orders.module.ts#OrdersModule"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/app.module.ts#AppModule",
+      "target": "module:src/payments/payments.module.ts#PaymentsModule",
+      "location": {
+        "file": "src/app.module.ts",
+        "line": 10,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/app.module.ts#AppModule->module:src/payments/payments.module.ts#PaymentsModule"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/checkout/checkout.module.ts#CheckoutModule",
+      "target": "module:src/orders/orders.module.ts#OrdersModule",
+      "location": {
+        "file": "src/checkout/checkout.module.ts",
+        "line": 6,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/checkout/checkout.module.ts#CheckoutModule->module:src/orders/orders.module.ts#OrdersModule"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/orders/orders.module.ts#OrdersModule",
+      "target": "module:src/customers/customers.module.ts#CustomersModule",
+      "location": {
+        "file": "src/orders/orders.module.ts",
+        "line": 9,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/orders/orders.module.ts#OrdersModule->module:src/customers/customers.module.ts#CustomersModule"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/orders/orders.module.ts#OrdersModule",
+      "target": "module:src/inventory/inventory.module.ts#InventoryModule",
+      "location": {
+        "file": "src/orders/orders.module.ts",
+        "line": 9,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/orders/orders.module.ts#OrdersModule->module:src/inventory/inventory.module.ts#InventoryModule"
+    },
+    {
+      "type": "imports",
+      "source": "module:src/orders/orders.module.ts#OrdersModule",
+      "target": "module:src/payments/payments.module.ts#PaymentsModule",
+      "location": {
+        "file": "src/orders/orders.module.ts",
+        "line": 9,
+        "column": 1
+      },
+      "confidence": "certain",
+      "id": "imports:module:src/orders/orders.module.ts#OrdersModule->module:src/payments/payments.module.ts#PaymentsModule"
+    },
+    {
+      "type": "injects",
+      "source": "controller:src/checkout/checkout.controller.ts#CheckoutController",
+      "target": "service:src/checkout/checkout.service.ts#CheckoutService",
+      "location": {
+        "file": "src/checkout/checkout.controller.ts",
+        "line": 6,
+        "column": 15
+      },
+      "confidence": "certain",
+      "id": "injects:controller:src/checkout/checkout.controller.ts#CheckoutController->service:src/checkout/checkout.service.ts#CheckoutService"
+    },
+    {
+      "type": "injects",
+      "source": "controller:src/customers/customers.controller.ts#CustomersController",
+      "target": "service:src/customers/customers.service.ts#CustomersService",
+      "location": {
+        "file": "src/customers/customers.controller.ts",
+        "line": 6,
+        "column": 15
+      },
+      "confidence": "certain",
+      "id": "injects:controller:src/customers/customers.controller.ts#CustomersController->service:src/customers/customers.service.ts#CustomersService"
+    },
+    {
+      "type": "injects",
+      "source": "controller:src/inventory/inventory.controller.ts#InventoryController",
+      "target": "service:src/inventory/inventory.service.ts#InventoryService",
+      "location": {
+        "file": "src/inventory/inventory.controller.ts",
+        "line": 6,
+        "column": 15
+      },
+      "confidence": "certain",
+      "id": "injects:controller:src/inventory/inventory.controller.ts#InventoryController->service:src/inventory/inventory.service.ts#InventoryService"
+    },
+    {
+      "type": "injects",
+      "source": "controller:src/orders/orders.controller.ts#OrdersController",
+      "target": "service:src/orders/orders.service.ts#OrdersService",
+      "location": {
+        "file": "src/orders/orders.controller.ts",
+        "line": 12,
+        "column": 15
+      },
+      "confidence": "certain",
+      "id": "injects:controller:src/orders/orders.controller.ts#OrdersController->service:src/orders/orders.service.ts#OrdersService"
+    },
+    {
+      "type": "injects",
+      "source": "controller:src/payments/payments.controller.ts#PaymentsController",
+      "target": "service:src/payments/payments.service.ts#PaymentsService",
+      "location": {
+        "file": "src/payments/payments.controller.ts",
+        "line": 6,
+        "column": 15
+      },
+      "confidence": "certain",
+      "id": "injects:controller:src/payments/payments.controller.ts#PaymentsController->service:src/payments/payments.service.ts#PaymentsService"
+    },
+    {
+      "type": "injects",
+      "source": "service:src/checkout/checkout.service.ts#CheckoutService",
+      "target": "service:src/orders/orders.service.ts#OrdersService",
+      "location": {
+        "file": "src/checkout/checkout.service.ts",
+        "line": 6,
+        "column": 15
+      },
+      "confidence": "certain",
+      "id": "injects:service:src/checkout/checkout.service.ts#CheckoutService->service:src/orders/orders.service.ts#OrdersService"
+    },
+    {
+      "type": "injects",
+      "source": "service:src/orders/orders.service.ts#OrdersService",
+      "target": "repository:src/orders/orders.repository.ts#OrderRepository",
+      "location": {
+        "file": "src/orders/orders.service.ts",
+        "line": 14,
+        "column": 5
+      },
+      "confidence": "certain",
+      "id": "injects:service:src/orders/orders.service.ts#OrdersService->repository:src/orders/orders.repository.ts#OrderRepository"
+    },
+    {
+      "type": "injects",
+      "source": "service:src/orders/orders.service.ts#OrdersService",
+      "target": "service:src/customers/customers.service.ts#CustomersService",
+      "location": {
+        "file": "src/orders/orders.service.ts",
+        "line": 11,
+        "column": 5
+      },
+      "confidence": "certain",
+      "id": "injects:service:src/orders/orders.service.ts#OrdersService->service:src/customers/customers.service.ts#CustomersService"
+    },
+    {
+      "type": "injects",
+      "source": "service:src/orders/orders.service.ts#OrdersService",
+      "target": "service:src/inventory/inventory.service.ts#InventoryService",
+      "location": {
+        "file": "src/orders/orders.service.ts",
+        "line": 12,
+        "column": 5
+      },
+      "confidence": "certain",
+      "id": "injects:service:src/orders/orders.service.ts#OrdersService->service:src/inventory/inventory.service.ts#InventoryService"
+    },
+    {
+      "type": "injects",
+      "source": "service:src/orders/orders.service.ts#OrdersService",
+      "target": "service:src/payments/payments.service.ts#PaymentsService",
+      "location": {
+        "file": "src/orders/orders.service.ts",
+        "line": 13,
+        "column": 5
+      },
+      "confidence": "certain",
+      "id": "injects:service:src/orders/orders.service.ts#OrdersService->service:src/payments/payments.service.ts#PaymentsService"
+    },
+    {
+      "id": "injects:service:src/payments/payments.service.ts#PaymentsService->service:src/payments/legacy-billing.service.ts#LegacyBillingService",
+      "type": "injects",
+      "source": "service:src/payments/payments.service.ts#PaymentsService",
+      "target": "service:src/payments/legacy-billing.service.ts#LegacyBillingService",
+      "confidence": "certain"
+    },
+    {
+      "type": "publishes",
+      "source": "service:src/orders/orders.service.ts#OrdersService",
+      "target": "event:<events>#order.created",
+      "location": {
+        "file": "src/orders/orders.service.ts",
+        "line": 24,
+        "column": 5
+      },
+      "confidence": "inferred",
+      "id": "publishes:service:src/orders/orders.service.ts#OrdersService->event:<events>#order.created"
+    }
+  ],
+  "endpoints": [
+    {
+      "id": "GET:/customers/:id#CustomersController.find",
+      "controller": "controller:src/customers/customers.controller.ts#CustomersController",
+      "method": "GET",
+      "path": "/customers/:id",
+      "handler": "find",
+      "source": {
+        "file": "src/customers/customers.controller.ts",
+        "line": 8,
+        "column": 3
+      }
+    },
+    {
+      "id": "GET:/inventory/:sku#InventoryController.availability",
+      "controller": "controller:src/inventory/inventory.controller.ts#InventoryController",
+      "method": "GET",
+      "path": "/inventory/:sku",
+      "handler": "availability",
+      "source": {
+        "file": "src/inventory/inventory.controller.ts",
+        "line": 8,
+        "column": 3
+      }
+    },
+    {
+      "id": "GET:/payments/:id#PaymentsController.find",
+      "controller": "controller:src/payments/payments.controller.ts#PaymentsController",
+      "method": "GET",
+      "path": "/payments/:id",
+      "handler": "find",
+      "source": {
+        "file": "src/payments/payments.controller.ts",
+        "line": 8,
+        "column": 3
+      }
+    },
+    {
+      "id": "POST:/checkout#CheckoutController.checkout",
+      "controller": "controller:src/checkout/checkout.controller.ts#CheckoutController",
+      "method": "POST",
+      "path": "/checkout",
+      "handler": "checkout",
+      "source": {
+        "file": "src/checkout/checkout.controller.ts",
+        "line": 8,
+        "column": 3
+      }
+    },
+    {
+      "id": "POST:/orders#OrdersController.create",
+      "controller": "controller:src/orders/orders.controller.ts#OrdersController",
+      "method": "POST",
+      "path": "/orders",
+      "handler": "create",
+      "source": {
+        "file": "src/orders/orders.controller.ts",
+        "line": 14,
+        "column": 3
+      }
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,10 @@
+node_modules/
+.pnpm-store/
+dist/
+!github-action/dist/
+!github-action/dist/index.cjs
+build/
+coverage/
+*.tsbuildinfo
+architecture.json
+.DS_Store

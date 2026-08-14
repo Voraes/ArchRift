@@ -1,0 +1,38 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "declaration": false,
+    "declarationMap": false
+  },
+  "files": [
+    "vitest.config.ts",
+    "packages/core/src/graph-builder.test.ts",
+    "packages/core/src/graph-index.test.ts",
+    "packages/core/src/diff-impact.test.ts",
+    "packages/analyzer-nestjs/src/nest-analyzer.test.ts",
+    "packages/cli/src/analyze.test.ts",
+    "packages/cli/src/architecture-files.test.ts",
+    "packages/cli/src/workspace.test.ts",
+    "packages/rules/src/rules.test.ts",
+    "packages/reporter/src/review.test.ts",
+    "github-action/src/event.test.ts",
+    "github-action/src/git.test.ts",
+    "github-action/src/github.test.ts",
+    "github-action/src/integration.test.ts",
+    "github-action/src/run.test.ts",
+    "apps/viewer/src/client/view-model.test.ts",
+    "apps/viewer/src/server/server.test.ts"
+  ],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/analyzer-typescript" },
+    { "path": "packages/analyzer-nestjs" },
+    { "path": "packages/rules" },
+    { "path": "packages/reporter" },
+    { "path": "apps/viewer/tsconfig.server.json" },
+    { "path": "packages/cli" },
+    { "path": "examples/demo-nestjs" },
+    { "path": "github-action" }
+  ]
+}

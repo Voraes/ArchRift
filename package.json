@@ -1,0 +1,39 @@
+{
+  "name": "archrift-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Architecture intelligence for NestJS applications",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/archrift/archrift.git"
+  },
+  "type": "module",
+  "packageManager": "pnpm@11.17.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -b && pnpm --filter @archrift/viewer build:client && pnpm --filter @archrift/github-action bundle",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "tsc -b --pretty false && pnpm --filter @archrift/viewer typecheck:client",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "prepare:demo": "node scripts/prepare-demo.mjs",
+    "inspect:demo": "node packages/cli/dist/bin.js inspect examples/demo-nestjs",
+    "analyze:demo": "node packages/cli/dist/bin.js analyze examples/demo-nestjs --output architecture.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^24.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^10.0.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.0.0",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^3.0.0"
+  }
+}

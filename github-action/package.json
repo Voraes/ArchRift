@@ -1,0 +1,30 @@
+{
+  "name": "@archrift/github-action",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Serverless GitHub pull-request architecture intelligence for ArchRift",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/archrift/archrift.git",
+    "directory": "github-action"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "type": "module",
+  "files": [
+    "action.yml",
+    "dist/index.cjs"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "bundle": "esbuild src/index.ts --bundle --platform=node --target=node24 --format=cjs --outfile=dist/index.cjs --legal-comments=none"
+  },
+  "dependencies": {
+    "@archrift/analyzer-nestjs": "workspace:*",
+    "@archrift/core": "workspace:*",
+    "@archrift/reporter": "workspace:*",
+    "@archrift/rules": "workspace:*"
+  }
+}

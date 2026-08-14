@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "baseUrl": ".",
+    "paths": {
+      "@archrift/core": ["packages/core/src/index.ts"],
+      "@archrift/analyzer-typescript": ["packages/analyzer-typescript/src/index.ts"],
+      "@archrift/analyzer-nestjs": ["packages/analyzer-nestjs/src/index.ts"],
+      "@archrift/rules": ["packages/rules/src/index.ts"],
+      "@archrift/reporter": ["packages/reporter/src/index.ts"]
+    },
+    "lib": ["ES2022"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "verbatimModuleSyntax": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}

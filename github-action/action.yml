@@ -1,0 +1,44 @@
+name: ArchRift Architecture Review
+description: Compare NestJS architecture across a pull request and enforce architecture rules.
+author: ArchRift
+
+inputs:
+  project-path:
+    description: Path to the NestJS project, relative to the repository root.
+    required: false
+    default: .
+  config-path:
+    description: Path to the rules file, relative to the project path.
+    required: false
+    default: archrift.config.yml
+  github-token:
+    description: GitHub token used to update the pull request report. Omit to use only the job summary.
+    required: false
+  comment:
+    description: Whether to create or update one pull request comment when a token is provided.
+    required: false
+    default: 'true'
+  base-sha:
+    description: Optional base commit override. Primarily useful outside pull_request events.
+    required: false
+  head-sha:
+    description: Optional head commit override. Primarily useful outside pull_request events.
+    required: false
+
+outputs:
+  impact-level:
+    description: NONE, LOW, MEDIUM, or HIGH.
+  affected-components:
+    description: Number of potentially affected components.
+  violations:
+    description: Number of architecture rule violations in the head revision.
+  report:
+    description: The generated Markdown architecture report.
+
+runs:
+  using: node24
+  main: dist/index.cjs
+
+branding:
+  icon: git-pull-request
+  color: purple

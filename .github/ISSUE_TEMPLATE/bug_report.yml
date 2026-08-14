@@ -1,0 +1,36 @@
+name: Bug report
+description: Report incorrect analysis, CLI behavior, viewer behavior, or GitHub Action behavior.
+title: 'bug: '
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve ArchRift. Please remove proprietary source from reproductions.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the observed and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Provide a small repository, fixture, or source excerpt and the command you ran.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ArchRift version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Node 24, pnpm 11, macOS/Linux/Windows
+    validations:
+      required: true

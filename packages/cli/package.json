@@ -1,0 +1,53 @@
+{
+  "name": "@archrift/cli",
+  "version": "0.1.0",
+  "description": "Architecture intelligence for NestJS applications",
+  "keywords": [
+    "architecture",
+    "nestjs",
+    "typescript",
+    "dependency-graph",
+    "static-analysis"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/archrift/archrift.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://github.com/archrift/archrift#readme",
+  "bugs": {
+    "url": "https://github.com/archrift/archrift/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "bin": {
+    "archrift": "./dist/bin.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@archrift/analyzer-nestjs": "workspace:*",
+    "@archrift/core": "workspace:*",
+    "@archrift/rules": "workspace:*",
+    "@archrift/viewer": "workspace:*",
+    "commander": "^14.0.0"
+  }
+}

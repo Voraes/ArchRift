@@ -1,0 +1,12 @@
+rules:
+  - name: controllers-must-not-access-repositories
+    from:
+      type: controller
+    disallow:
+      type: repository
+
+  - name: checkout-must-not-depend-directly-on-payments
+    from:
+      module: CheckoutModule
+    disallow:
+      module: PaymentsModule

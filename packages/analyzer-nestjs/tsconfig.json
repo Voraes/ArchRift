@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "composite": true,
+    "tsBuildInfoFile": ".tsbuildinfo"
+  },
+  "references": [{ "path": "../core" }, { "path": "../analyzer-typescript" }],
+  "include": ["src/**/*.ts"],
+  "exclude": ["src/__fixtures__", "src/**/*.test.ts"]
+}

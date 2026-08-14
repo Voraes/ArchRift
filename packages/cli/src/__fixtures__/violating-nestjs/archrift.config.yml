@@ -1,0 +1,6 @@
+rules:
+  - name: controllers-must-not-access-repositories
+    from:
+      type: controller
+    disallow:
+      type: repository

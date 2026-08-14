@@ -1,0 +1,36 @@
+{
+  "name": "@archrift/analyzer-typescript",
+  "version": "0.1.0",
+  "description": "Reusable TypeScript AST infrastructure for architecture analysis",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/archrift/archrift.git",
+    "directory": "packages/analyzer-typescript"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@archrift/core": "workspace:*",
+    "ts-morph": "^27.0.0"
+  }
+}
