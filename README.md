@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/archrift-logo.png" alt="ArchRift logo" width="180" />
+</p>
+
 # ArchRift
 
 **Architecture intelligence for NestJS applications.** Analyze the system, enforce dependency

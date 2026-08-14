@@ -165,7 +165,7 @@ function ArchitectureWorkspace({
       <header className="topbar">
         <div className="brand">
           <span className="brand-mark" aria-hidden="true">
-            <Layers3 size={18} />
+            <img src="/archrift-logo.png" alt="" />
           </span>
           <div>
             <strong>ArchRift</strong>
@@ -459,7 +459,7 @@ function StatusScreen({
   return (
     <main className="status-screen" data-error={error} aria-live={error ? 'assertive' : 'polite'}>
       <span className="brand-mark">
-        <Layers3 size={20} />
+        <img src="/archrift-logo.png" alt="" />
       </span>
       <h1>{title}</h1>
       <p>{detail}</p>

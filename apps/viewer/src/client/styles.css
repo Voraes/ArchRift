@@ -489,11 +489,14 @@ button {
   height: 34px;
   flex: 0 0 auto;
   place-items: center;
-  border: 1px solid color-mix(in srgb, var(--accent) 42%, var(--border));
-  border-radius: 9px;
-  color: var(--accent);
-  background: var(--accent-wash);
-  box-shadow: inset 0 0 16px rgba(94, 225, 179, 0.04);
+}
+
+.brand-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 7px rgba(94, 225, 179, 0.18));
 }
 
 .brand > div:last-child {
@@ -1312,15 +1315,12 @@ kbd {
 }
 
 .status-screen .brand-mark {
-  color: #5ee1b3;
-  border-color: rgba(94, 225, 179, 0.35);
-  background: rgba(94, 225, 179, 0.1);
+  width: 56px;
+  height: 56px;
 }
 
-.status-screen[data-error='true'] .brand-mark {
-  color: #ff6577;
-  border-color: rgba(255, 101, 119, 0.35);
-  background: rgba(255, 101, 119, 0.1);
+.status-screen[data-error='true'] .brand-mark img {
+  filter: grayscale(0.35) drop-shadow(0 0 7px rgba(255, 101, 119, 0.2));
 }
 
 .loading-line {
