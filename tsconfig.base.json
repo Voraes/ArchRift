@@ -9,7 +9,8 @@
       "@archrift/analyzer-typescript": ["packages/analyzer-typescript/src/index.ts"],
       "@archrift/analyzer-nestjs": ["packages/analyzer-nestjs/src/index.ts"],
       "@archrift/rules": ["packages/rules/src/index.ts"],
-      "@archrift/reporter": ["packages/reporter/src/index.ts"]
+      "@archrift/reporter": ["packages/reporter/src/index.ts"],
+      "@archrift/viewer": ["apps/viewer/src/server/index.ts"]
     },
     "lib": ["ES2022"],
     "strict": true,

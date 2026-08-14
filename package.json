@@ -9,7 +9,7 @@
     "url": "https://github.com/archrift/archrift.git"
   },
   "type": "module",
-  "packageManager": "pnpm@11.17.0",
+  "packageManager": "pnpm@10.34.0",
   "engines": {
     "node": ">=20"
   },
