@@ -8,6 +8,10 @@
 boundaries, understand the blast radius of changes, and review architecture directly in pull
 requests.
 
+[![CI](https://github.com/Voraes/ArchRift/actions/workflows/ci.yml/badge.svg)](https://github.com/Voraes/ArchRift/actions/workflows/ci.yml)
+![Node.js 20+](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f2c94c.svg)](LICENSE)
+
 ![ArchRift interactive architecture viewer](docs/assets/architecture-viewer.png)
 
 ArchRift statically reads TypeScript syntax and produces a deterministic, source-linked
